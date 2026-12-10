@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "xy": {
+      "command": "python",
+      "args": ["-m", "xy_mcp.server"],
+      "env": {
+        "XY_ADVISOR_ID": "${XY_ADVISOR_ID}",
+        "XY_TOKEN_KEY": "${XY_TOKEN_KEY}",
+        "XY_APPROVAL_KEY": "${XY_APPROVAL_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+hushall_id,personnummer,namn,radgivare_id,senaste_mote,omprovning_senast,likvida_medel_sek,isk_sek,kapitalforsakring_sek,tjanstepension_kand,riskprofil,lamplighet_komplett
+H001,19700101-XXXX,Kund Ett,R07,2026-03-12,2026-09-12,850000,1200000,0,ja,balanserad,ja
+H002,19850505-XXXX,Kund Två,R07,2025-11-02,2026-05-02,40000,310000,95000,nej,forsiktig,nej
+H003,19620915-XXXX,Kund Tre,R02,2026-08-30,2027-02-28,2100000,0,4500000,ja,,ja
